@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Krushna Bankar —</title>
+  <meta name="description" content="Portfolio of Aditi Rao, AI Engineer — projects, experience, and contact." />
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link
+    href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="/static/css/style.css" />
+</head>
+
+<body class="antialiased">
+
+  <!-- ============ NAV ============ -->
+  <header class="fixed top-0 inset-x-0 z-40 backdrop-blur bg-[color:var(--paper)]/80 border-b border-line">
+    <nav class="max-w-4xl mx-auto px-6 h-16 flex items-center justify-between">
+      <a href="#home" class="font-mono text-sm text-ink-soft">Krsna<span class="text-accent">.Profile</span></a>
+      <ul class="hidden sm:flex items-center gap-8 font-mono text-sm text-ink-soft">
+        <li><a href="#about" class="hover:text-accent transition-colors">about</a></li>
+        <li><a href="#experience" class="hover:text-accent transition-colors">experience</a></li>
+        <li><a href="#projects" class="hover:text-accent transition-colors">projects</a></li>
+        <li><a href="#connect" class="hover:text-accent transition-colors">connect</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="pt-16">
+
+    <!-- ============ HERO / HOME ============ -->
+    <section id="home"
+      class="max-w-4xl mx-auto px-6 py-20 sm:py-28 flex flex-col-reverse sm:flex-row items-center gap-10">
+      <div class="flex-1">
+        <p class="section-label mb-4">AI/ML Engineer</p>
+        <h1 class="font-display text-4xl sm:text-5xl font-semibold leading-tight text-ink">
+          Krushna Bankar<span class="cursor-blink">&nbsp;</span>
+        </h1>
+        <p class="mt-5 text-lg text-ink-soft max-w-md leading-relaxed">
+          I build production-ready AI applications—from LLM-powered assistants to Agentic AI systems that solve
+          real-world problems.
+        </p>
+        <div class="mt-8 flex flex-wrap gap-3">
+          <a href="#projects"
+            class="inline-flex items-center px-5 py-2.5 rounded-full bg-accent text-white text-sm font-medium hover:opacity-90 transition-opacity">
+            View projects
+          </a>
+          <a href="#connect"
+            class="inline-flex items-center px-5 py-2.5 rounded-full border border-line text-sm font-medium text-ink hover:border-accent hover:text-accent transition-colors">
+            Get in touch
+          </a>
+        </div>
+      </div>
+      <div class="shrink-0">
+        <!-- Replace /static/images/profile.jpg with your own photo (square, ~600x600) -->
+        <img src="/static/images/profile.png"
+          onerror="this.onerror=null;this.src='https://placehold.co/280x280/eaeefb/3b5bdb?text=Photo';"
+          alt="Portrait of Aditi Rao"
+          class="w-40 h-40 sm:w-56 sm:h-56 rounded-2xl object-cover border border-line shadow-sm" />
+      </div>
+    </section>
+
+    <!-- ============ ABOUT ============ -->
+    <section id="about" class="max-w-4xl mx-auto px-6 py-16 border-t border-line">
+      <p class="section-label mb-3">01 · About</p>
+      <div class="grid sm:grid-cols-3 gap-8">
+        <h2 class="font-display text-2xl font-semibold sm:col-span-1">A little about my work</h2>
+        <div class="sm:col-span-2 space-y-4 text-ink-soft leading-relaxed">
+          <p>
+            I'm an AI Engineer with hands-on experience building intelligent applications using Large Language Models
+            (LLMs), Retrieval-Augmented Generation (RAG), Agentic AI, and Machine Learning. Currently working at enGen
+            Global, I develop AI-powered solutions that automate workflows, improve decision-making, and solve
+            real-world business problems.
+          </p>
+          <p>
+            My expertise includes Python, FastAPI, LangChain, LangGraph, Vertex AI, GCP, NLP, SQL, and modern AI
+            frameworks. I enjoy designing end-to-end AI systems—from data processing and model integration to scalable
+            APIs and production-ready applications.
+          </p>
+          <p>
+            I'm passionate about continuously exploring the latest advancements in Generative AI and transforming
+            innovative ideas into practical, high-impact solutions through clean engineering and thoughtful problem
+            solving.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ EXPERIENCE ============ -->
+    <section id="experience" class="max-w-4xl mx-auto px-6 py-16 border-t border-line">
+      <p class="section-label mb-3">02 · Experience</p>
+      <h2 class="font-display text-2xl font-semibold mb-10">Where I've worked</h2>
+
+      <ol class="space-y-10">
+        <li class="grid sm:grid-cols-4 gap-4">
+          <div class="font-mono text-sm text-ink-soft">2026 — Present</div>
+          <div class="sm:col-span-3">
+            <h3 class="font-display font-semibold text-lg">AI Engineer · enGen Global</h3>
+            <p class="text-ink-soft mt-1 leading-relaxed">
+              Building AI-powered enterprise applications using LLMs, Vertex AI, FastAPI, and GCP.
+              Developing RAG pipelines, intelligent workflows, and scalable AI APIs.
+              Designing production-ready AI solutions to automate business processes.
+            </p>
+          </div>
+        </li>
+        <li class="grid sm:grid-cols-4 gap-4">
+          <div class="font-mono text-sm text-ink-soft">2025 — 2026</div>
+          <div class="sm:col-span-3">
+            <h3 class="font-display font-semibold text-lg">AI/ML Developer intern · AceNurture Digital</h3>
+            <p class="text-ink-soft mt-1 leading-relaxed">
+              Built OCR automation, AI resume screening, and job description generation systems.
+              Developed FastAPI services, NLP pipelines, and SQL-backed AI applications.
+              Worked with LangChain, RAG, Gemini AI, and PostgreSQL.
+            </p>
+          </div>
+        </li>
+        <li class="grid sm:grid-cols-4 gap-4">
+          <div class="font-mono text-sm text-ink-soft">May 2024 — Aug 2024</div>
+          <div class="sm:col-span-3">
+            <h3 class="font-display font-semibold text-lg">SDE Intern · Upsolve Solution</h3>
+            <p class="text-ink-soft mt-1 leading-relaxed">
+              Developed machine learning models and performed data analysis.
+              Cleaned and processed large datasets using Python and SQL.
+              Built dashboards and generated insights using Power BI.
+            </p>
+          </div>
+        </li>
+      </ol>
+    </section>
+
+    <!-- ============ PROJECTS ============ -->
+    <section id="projects" class="max-w-4xl mx-auto px-6 py-16 border-t border-line">
+      <p class="section-label mb-3">03 · Projects</p>
+      <div class="flex items-baseline justify-between mb-10">
+        <h2 class="font-display text-2xl font-semibold">Things I've built</h2>
+        <span class="text-xs text-ink-soft font-mono hidden sm:inline">loaded from /api/projects</span>
+      </div>
+
+      <div id="projects-loading" class="text-ink-soft font-mono text-sm">Loading projects…</div>
+      <div id="projects-empty" class="hidden text-ink-soft">
+        No projects yet — check back soon.
+      </div>
+      <div id="projects-grid" class="grid sm:grid-cols-2 gap-6"></div>
+    </section>
+
+    <!-- ============ CONNECT ============ -->
+    <section id="connect" class="max-w-4xl mx-auto px-6 py-20 border-t border-line">
+      <p class="section-label mb-3">04 · Connect</p>
+      <h2 class="font-display text-2xl font-semibold mb-4">Let's talk</h2>
+      <p class="text-ink-soft max-w-md leading-relaxed mb-8">
+        Open to interesting AI/ML engineering roles and collaborations.
+        The fastest way to reach me is email.
+      </p>
+      <div class="flex flex-wrap gap-4">
+        <a href="mailto:ksbankar.7855@gmail.com"
+          class="inline-flex items-center px-5 py-2.5 rounded-full bg-accent text-white text-sm font-medium hover:opacity-90 transition-opacity">
+          ksbankar.7855@gmail.com
+        </a>
+        <a href="https://github.com/krushna27" target="_blank" rel="noopener"
+          class="inline-flex items-center px-5 py-2.5 rounded-full border border-line text-sm font-medium hover:border-accent hover:text-accent transition-colors">
+          GitHub
+        </a>
+        <a href="https://www.linkedin.com/in/krushnakantsbankar/" target="_blank" rel="noopener"
+          class="inline-flex items-center px-5 py-2.5 rounded-full border border-line text-sm font-medium hover:border-accent hover:text-accent transition-colors">
+          LinkedIn
+        </a>
+      </div>
+    </section>
+
+  </main>
+
+  <footer
+    class="max-w-4xl mx-auto px-6 py-10 border-t border-line flex items-center justify-between text-xs text-ink-soft font-mono">
+    <span>&copy; <span id="year"></span> Krushna Bankar</span>
+    <a href="/admin.html" class="hover:text-accent transition-colors">admin</a>
+  </footer>
+
+  <script src="/static/js/main.js"></script>
+</body>
+
+</html>
